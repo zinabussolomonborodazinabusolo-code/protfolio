@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myportfolio</title>
+    <link rel="stylesheet" href="https://getbootstrap.com/docs/5.2/customize/color/"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+   <style>
+   * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0d1224;
+  color: #e5e9f3;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1, h2, h3 { margin: 0 0 10px 0; }
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+nav {
+  padding: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+nav .left{
+font-size:20px;
+color: orange;
+}
+
+nav .right a {
+  margin-left: 25px;
+  font-size: 16px;
+  color:orange;
+  transition: .3s;
+}
+
+nav .right a:hover { color: #fff; }
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.hero {
+  padding: 80px 0;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.hero.container {
+  padding: 50px 0;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.profile-wrapper {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+
+.profile-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-left: 250px;
+  border: 4px solid #1c233b;
+}
+
+/* DASH RING */
+.dash-ring {
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  width: 244px;
+  height: 244px;
+  border-radius: 50%;
+  margin-left: 250px;
+  border: 3px dashed #5865f2;
+  animation: spin 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.hero p {
+  color: #98a3b9;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 20px;
+  transition: .3s;
+}
+
+.btn-primary { background: #5865f2; color: white; }
+.btn-secondary { background: #1c233b; color: #d4d9e8; }
+
+.btn:hover { transform: translateY(-3px); }
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* =========================================================
+   ABOUT SECTION
+========================================================= */
+
+#about {
+  padding: 10px 0;
+}
+
+#about p {
+  width: 100%;
+  max-width: 600px;
+  color: #a4aec1;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   SKILLS SECTION
+========================================================= */
+
+#skills {
+  padding: 20px 0;
+}
+
+.skill {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: #1c233b;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #d8dcec;
+}
+
+/* =========================================================
+   PROJECTS SECTION
+========================================================= */
+
+#project {
+  padding: 30px 0;
+}
+
+.project-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.project-card {
+  background: #1b2035;
+  border: 1px solid #2e3654;
+  padding: 15px;
+  border-radius: 16px;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #5865f2;
+}
+
+.thumb {
+  background: #2e3654;
+  height: 151px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-card p {
+  color: #97a2b5;
+  font-size: 14px;
+}
+
+/* =========================================================
+   CONTACT SECTION
+========================================================= */
+
+#contact {
+  padding: 40px 0;
+}
+
+form {
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  background: #1b2035;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #2c3453;
+  font-size: 15px;
+  color: white;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+footer {
+  text-align:center;
+  padding: 30px;
+  margin-top:30px;
+  color: #808aa1;
+  margin-bottom:10px;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+========================================================= */
+
+/* Extra Large Screens */
+@media (min-width: 1400px) {
+  .container { max-width: 1400px; }
+  .hero h1 { font-size: 60px; }
+}
+
+/* Desktop Large */
+@media (max-width: 1199px) {
+  .hero h1 { font-size: 45px; }
+  .profile-wrapper img, .dash-ring { margin-left: 0; }
+}
+
+/* Tablets Landscape */
+@media (max-width: 991px) {
+  nav { flex-direction: column; gap: 10px; }
+  nav .right { justify-content: center; flex-wrap: wrap; }
+
+  .hero { flex-direction: column; text-align: center; }
+  .profile-wrapper { margin: auto; }
+
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tablets Portrait / Large Mobiles */
+@media (max-width: 767px) {
+  .hero h1 { font-size: 34px; }
+  .btn { padding: 10px 18px; }
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .hero h1 { font-size: 28px; }
+  nav .right a { font-size: 13px; }
+  .thumb { height: 120px; }
+}
+
+/* Very Small Phones */
+@media (max-width: 350px) {
+  .hero h1 { font-size: 24px; }
+  .btn { width: 100%; margin-right: 0; }
+}
+
+
+   </style>
+</head>
+<body>
+<nav class="container">
+  <div class="left">Zinabu Solomon</div>
+  <div class="right">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero container">
+  <div>
+    <h1>Hi, I'm <br>Zinabu Solomon</h1>
+    <p>Frontend Developer — I build modern and responsive web applications. </p>
+    <p>I am building responsive app using JavaScript , Csharpe or java software.</p>
+    <p> I am also data analysis for origantiziton and government data so,it make discussion .</p>
+    <a class="btn btn-primary" href="#project">View Projects</a>
+    <a class="btn btn-secondary" href="#contact">Contact Me</a>
+  </div>
+<div class="profile-wrapper">
+  <div class="dash-ring"></div>
+  <img src="photo_2025-10-27_05-36-40.jpg" alt="profile">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a web developer with strong skills in modern frontend technologies.
+    I enjoy building beautiful, responsive UI and constantly learning new tools.
+    I am developer back end using php,nodejs with their frame modern and beautiful way.
+    I was developed student management system project using htm,css, javascript for font
+    side and for back end php so i have storng skill for developing font and back end.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container">
+  <h2 class="section-title">Skills</h2>
+  <div class="skill">
+    <span class="badge">HTML</span>
+    <span class="badge">CSS</span>
+    <span class="badge">JavaScript</span>
+    <span class="badge">React</span>
+    <span class="badge">UI Design</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="project" class="container">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <div class="thumb"><img src="couser.jfif"></div>
+      <h3>Project Name</h3>
+      <p>Interactive UI built using HTML and CSS.</p>
+    </div>
+
+    <div class="project-card">
+      <div class="thumb"><img src="reponsive.jfif"></div>
+      <h3>Portfolio Demo</h3>
+      <p>Minimal and clean responsive layout.</p>
+    </div>
+
+    <div class="project-card">
+      <div class="thumb"><img src="download.jfif"></div>
+      <h3>Web App</h3>
+      <p>Frontend focused project with modern styling.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container">
+  <h2 class="section-title">Contact</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Message" required></textarea>
+    <button class="btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Zinabu Solomon — All Rights Reserved
+  <div style="margin-top:15px;">
+    <a href="https://facebook.com" target="_blank" style="margin:0 10px; color:orange; font-size:38px;">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://youtube.com" target="_blank" style="margin:0 10px; color:orange; font-size:38px;">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://t.me" target="_blank" style="margin:0 10px; color:orange; font-size:38px;">
+      <i class="fab fa-telegram"></i>
+    </a>
+  </div>
+</footer>
+</body>
+</html>
